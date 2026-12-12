@@ -11,3 +11,12 @@
 - Регулярные платежи за использование
 - Меньше начальных инвестиций
 - Масштабирование затрат вместе с нагрузкой
+
+<img width="1001" height="495" alt="image" src="https://github.com/user-attachments/assets/75c56595-c817-4224-bf47-bed704387647" />
+
+# Види хмар
+<img width="966" height="544" alt="image" src="https://github.com/user-attachments/assets/66bf3464-beb0-4ad9-ac1d-7f72401152c3" />
+
+- Публичная
+- Гибридная
+- Приватная
