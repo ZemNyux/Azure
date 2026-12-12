@@ -85,7 +85,7 @@ DigitalOceanDroplets IaaS - Виртуальные выделенные серв
 
 Azure Virtual Machines IaaS - Виртуальные машины с полным доступом к ОС
 
-Saleforce CRM SaaS - Готовая облачная CRM-система
+Saleforce CRM SaaS - Готовая Облачная платформа CRM для управления взаимоотношениями с клиентами
 
 Heroku PaaS - Классическая облачная платформа для хостинга и запуска кода
 
