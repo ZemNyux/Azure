@@ -2,4 +2,6 @@
 
 <img width="1215" height="806" alt="image" src="https://github.com/user-attachments/assets/74bd3b1c-bae9-485f-a200-eef72a132393" />
 
-#CapEx - капитальные расходы
+# CapEx - Капитальные расходы
+
+# OpEx - Операционные расходы 
