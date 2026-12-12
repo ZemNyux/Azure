@@ -75,9 +75,7 @@
   * *Кто за что отвечает:* Вы просто открываете браузер или приложение и пользуетесь готовым продуктом. Провайдер отвечает за всё ПО и инфраструктуру. Ты только пользуешься и конфигурируешь доступы.
   * *Примеры:* Google Workspace, Microsoft 365, Salesforce, Dropbox.
 
-<img width="1058" height="695" alt="image" src="https://github.com/user-attachments/assets/a7660dc6-a93e-4ceb-966d-4b4eb3ea5e38" />
-
-Canva SaaS - готовый онлайн-редактор для графического дизайна
+<img width="1050" height="394" alt="image" src="https://github.com/user-attachments/assets/bc4c5526-4245-43a0-87ec-b123c2df2db5" />
 
 ### Дополнительные модели:
 * **DaaS (Desktop as a Service):** Виртуальный рабочий стол в облаке с доступом с любых устройств.
