@@ -52,7 +52,7 @@ Management Group  → Subscription  →  Resource Group  →  Resource
 
 ## 📍 3. География Azure
 
-<img width="976" height="475" alt="image" src="https://github.com/user-attachments/assets/1c051741-1b55-4554-a30d-0409d899c142" />
+<img width="976" height="475" alt="image" src="https://github.com/user-attachments/assets/811db4a1-ea14-47c6-a01e-e3ab6c2d0373" />
 
 * **Region (Регион):** Географическая область мира, в которой размещён как минимум один дата-центр Azure. Каждый регион — независимый набор дата-центров со своими вычислениями, хранением и сетью. Ресурсы создаются в конкретном регионе — ближе к пользователям, меньше задержка (latency).
 * **Region Pair (Пара регионов):** Пара географически отдалённых регионов, которую Azure связывает между собой. Зачем это нужно:
@@ -70,7 +70,7 @@ Management Group  → Subscription  →  Resource Group  →  Resource
 
 ## 🧱 4. Виды ключевых ресурсов Azure
 
-<img width="1004" height="450" alt="image" src="https://github.com/user-attachments/assets/3dc81c4b-9a52-4a2b-aad2-5474b6f6d17a" />
+<img width="1004" height="450" alt="image" src="https://github.com/user-attachments/assets/1c051741-1b55-4554-a30d-0409d899c142" />
 
 Внутри подписки создаются ресурсы разных категорий — у каждой категории своя задача:
 
