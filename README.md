@@ -1,18 +1,34 @@
 # ☁️ Azure — хмарні технології у розробці додатків
 
-![Cloud](https://img.shields.io/badge/cloud-Microsoft%20Azure-0078D4) ![Topic](https://img.shields.io/badge/topic-%D0%A5%D0%BC%D0%B0%D1%80%D0%BD%D1%96%20%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%97-blue) ![Course](https://img.shields.io/badge/course-IT%20Step%20Academy-orange) ![Direction](https://img.shields.io/badge/direction-Backend%20%C2%B7%20C%23%20%2F%20.NET-purple) ![Status](https://img.shields.io/badge/status-%F0%9F%9A%B0%20%D0%BE%D1%84%D0%BE%D1%80%D0%BC%D0%BB%D1%8F%D0%B5%D1%82%D1%81%D1%8F-yellow)
+![Cloud](https://img.shields.io/badge/cloud-Microsoft%20Azure-0078D4) ![Topic](https://img.shields.io/badge/topic-%D0%A5%D0%BC%D0%B0%D1%80%D0%BD%D1%96%20%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%97-blue) ![Course](https://img.shields.io/badge/course-IT%20Step%20Academy-orange) ![Direction](https://img.shields.io/badge/direction-Backend%20%C2%B7%20C%23%20%2F%20.NET-purple) ![Status](https://img.shields.io/badge/status-%F0%9F%9A%80%20in%20progress-green)
 
 Новая глава курса: **«Хмарні технології і використання Microsoft Azure під час розробки додатків»**. После 19 уроков ООП, LINQ, EF Core и локальных консольных/WinForms-проектов переходим на новый уровень — **облако**: деплой приложений в Azure, управляемые базы данных, хранилища и serverless.
 
-> 💡 **Идея репозитория:** здесь будут жить проекты и конспекты новой темы — всё, что связано с Azure и облачной разработкой. Репозиторий специально освобождён под неё (прежние C# ООП-проекты переехали в [CSharp](https://github.com/ZemNyux/CSharp)).
+> 💡 **Идея репозитория:** здесь живут конспекты, домашние задания и проекты облачной темы — всё, что связано с Azure и облачной разработкой. Репозиторий специально освобождён под неё (прежние C# ООП-проекты переехали в [CSharp](https://github.com/ZemNyux/CSharp)).
 
 ---
 
-## 🗓️ Тема занятия
+## 📂 Структура репозитория
 
-**Хмарні технології і використання Microsoft Azure під час розробки додатків**
+### 📝 Конспекты (notes)
 
-Что за ней стоит на практике:
+| Конспект | Темы |
+|---|---|
+| [`notes/`](notes/README.md) | Введение в облака: IaaS / PaaS / SaaS, модели ответственности, знакомство с Azure Portal |
+| [`notes2/`](notes2/README.md) | Сравнение облачных провайдеров: AWS vs Azure vs GCP, критерии выбора платформы |
+| [`notes3/`](notes3/README.md) | Архитектура Azure: иерархия ресурсов (Resource Group, Subscription, Management Group), регионы и Region Pairs, Availability Zones, ключевые сервисы, контейнеры (ACI, AKS, ACR), виртуальные машины |
+| [`notes4/`](notes4/README.md) | Azure Storage (Blob, File, Queue, Table, Disk, репликация, access tiers), HTTP/HTTPS (SSL/TLS, TLS handshake), кодирование (Base64), шифрование (симметричное и асимметричное) и хеширование |
+
+### 📚 Домашние задания (ДЗ)
+
+| Папка | Что внутри |
+|---|---|
+| [`dz1/`](dz1/) | Первое домашнее задание по облачной теме |
+| [`dz2/`](dz2/) | Второе домашнее задание по облачной теме |
+
+---
+
+## 🗓️ Темы занятий на практике
 
 - **Облако вместо сервера под столом** — IaaS / PaaS / SaaS простыми словами: кто за что отвечает, а что забирает на себя Azure
 - **Azure Portal** — рабочее место облачного разработчика: подписка, resource groups, ресурсы, биллинг
@@ -21,20 +37,6 @@
 - **Azure Blob Storage** — хранение файлов: контейнеры, блобы, строки подключения
 - **Azure Functions** — serverless: код запускается по событию, платить надо только за секунды выполнения
 - **CI/CD** — автодеплой из GitHub в Azure через GitHub Actions
-
----
-
-## 📂 Структура (заполняется по мере занятий)
-
-| Папка | Что планирую | Статус |
-|---|---|---|
-| `notes/` | Конспекты по хмарним технологіям: модели облаков, Azure Portal, тарифы | ⏳ после субботы |
-| `WebApp/` | ASP.NET Core-приложение, задеплоенное в Azure App Service | ⏳ план |
-| `AzureSql/` | EF Core + Azure SQL Database вместо LocalDB | ⏳ план |
-| `BlobDemo/` | Работа с Azure Blob Storage из C# | ⏳ план |
-| `Functions/` | Azure Functions — первый serverless | ⏳ план |
-
-> 🚧 Репозиторий только что оформлен под новую тему — таблицы выше это план, а не задним числом придуманные уроки. Всё реальное появится здесь после занятия.
 
 ---
 
