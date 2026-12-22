@@ -18,6 +18,7 @@
 | [`notes2/`](notes2/README.md) | Сравнение облачных провайдеров: AWS vs Azure vs GCP, критерии выбора платформы |
 | [`notes3/`](notes3/README.md) | Архитектура Azure: иерархия ресурсов (Resource Group, Subscription, Management Group), регионы и Region Pairs, Availability Zones, ключевые сервисы, контейнеры (ACI, AKS, ACR), виртуальные машины |
 | [`notes4/`](notes4/README.md) | Azure Storage (Blob, File, Queue, Table, Disk, репликация, access tiers), HTTP/HTTPS (SSL/TLS, TLS handshake), кодирование (Base64), шифрование (симметричное и асимметричное) и хеширование |
+| [`notes5/`](notes5/README.md) | Azure Storage изнутри: глубокий разбор пяти сервисов — Blob (бинарные объекты), File (оплата pay-as-you-go vs Google Диск), Queue (асинхронные очереди, FIFO, RabbitMQ), Table (нереляционная база «ключ–значение»), Disk (диски для VM) |
 
 ### 📚 Домашние задания (ДЗ)
 
