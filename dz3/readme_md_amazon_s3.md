@@ -8,7 +8,7 @@
 
 | Ресурс | Ссылка |
 | :--- | :--- |
-| **Рабочий сайт** | [http://20.240.249.149](http://20.240.249.149) (для локального запуска конечно потребуеться ручной запуск VM с Azure Portal - https://ibb.co/cKdhXnQ7)|
+| **Рабочий сайт** | [http://20.240.249.149](http://20.240.249.149) (для локального запуска конечно потребуеться ручной запуск VM с Azure Portal - https://ibb.co/W4YCFhDK)|
 | **GitHub-репозиторий (коммиты)** | [https://github.com/kasatjk/azure-drf-proj/commits/main/](https://github.com/kasatjk/azure-drf-proj/commits/main/) |
 | **Скриншот: открытие файла по подписанной S3-ссылке** | [https://ibb.co/9kVfX7yy](https://ibb.co/9kVfX7yy) |
 | **Скриншот: консоль AWS S3 (содержимое бакета)** | [https://ibb.co/TjSjnbk](https://ibb.co/TjSjnbk) |
