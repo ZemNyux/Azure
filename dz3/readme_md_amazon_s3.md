@@ -46,8 +46,3 @@ AWS_S3_REGION_NAME=eu-north-1
 ```
 
 ---
-
-## 📸 Подтверждение работы
-
-- **Открытие вложения с сайта по подписанной ссылке AWS4-HMAC-SHA256:** [https://ibb.co/9kVfX7yy](https://ibb.co/9kVfX7yy)
-- **Файл в бакете `nikita-tasks-media-2026` (`eu-north-1`) в консоли AWS S3:** [https://ibb.co/TjSjnbk](https://ibb.co/TjSjnbk)
