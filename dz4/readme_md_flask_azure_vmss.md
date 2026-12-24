@@ -1,8 +1,5 @@
 # Flask на Azure Virtual Machine Scale Sets (VMSS)
 
-Отчёт о выполнении задания **«Модуль 5. VM Scale Sets. Load Balancing»**.  
-Приложение контейнеризовано в Docker, загружено в собственный приватный реестр Azure Container Registry (ACR), автоматически развёрнуто на двух виртуальных машинах в Azure VMSS с помощью `CustomScript` и выведено наружу через Azure Load Balancer.
-
 ---
 
 ## 🔗 Ссылки для проверки
