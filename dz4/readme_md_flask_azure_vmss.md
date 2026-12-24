@@ -49,6 +49,9 @@ az acr repository show-tags --name flaskregistrynikita2412 --repository flask-ap
 # Результат: v1
 ```
 
+<img width="660" height="250" alt="image" src="https://github.com/user-attachments/assets/9e5ad123-cc70-467c-98fd-ba00dbd75a4f" />
+
+
 ### 3. Выбор региона и создание VMSS + Load Balancer + NSG
 В `polandcentral` линейка `Standard_B1*` была ограничена подпиской, а в `eastasia` уже была занята квота `4 / 4` vCPU. В **`koreacentral`** нашлась свободная квота (`0 / 4` vCPU) и бюджетный размер **`Standard_B2ts_v2`**.
 
