@@ -115,6 +115,9 @@ az vmss update-instances \
    * `curl -s http://20.196.219.106/health` → `{"status":"ok"}`
    * В браузере `http://20.196.219.106` отдаёт `{"status":"ok"}`.
 
+<img width="888" height="330" alt="image" src="https://github.com/user-attachments/assets/6fc663b0-6e3e-46c1-9d01-f851c25eb51a" />
+
+
 ---
 
 ## ⚠️ Особенности и отличия от методички
