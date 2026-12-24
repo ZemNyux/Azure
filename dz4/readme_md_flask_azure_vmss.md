@@ -85,6 +85,8 @@ az vmss create \
 ### 4. Настройка Load Balancer и NSG
 Для выхода VM в интернет (нужно для `apt-get` и `docker pull`), проверки состояния и проброса HTTP-трафика настроены:
 * **Health probe** `flask-health` — HTTP `/health`, порт `8000`, интервал `5` сек.
+* <img width="834" height="55" alt="image" src="https://github.com/user-attachments/assets/e98b530c-69ee-4031-9486-dbec1dfaa13b" />
+
 * **Outbound rule** `flask-outbound` — протокол `All`, `1024` порта на `flask-lb-nikita-bepool`.
 * **Load balancing rule** `LBRule` — обновлён проброс `80 → 8000` с `flask-health` и `--disable-outbound-snat true`.
 * **NSG rule** `Allow-LB-8000` — входящий TCP-трафик на порт `8000`.
