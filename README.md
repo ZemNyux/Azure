@@ -19,6 +19,7 @@
 | [`notes3/`](notes3/README.md) | Архитектура Azure: иерархия ресурсов (Resource Group, Subscription, Management Group), регионы и Region Pairs, Availability Zones, ключевые сервисы, контейнеры (ACI, AKS, ACR), виртуальные машины |
 | [`notes4/`](notes4/README.md) | Azure Storage (Blob, File, Queue, Table, Disk, репликация, access tiers), HTTP/HTTPS (SSL/TLS, TLS handshake), кодирование (Base64), шифрование (симметричное и асимметричное) и хеширование |
 | [`notes5/`](notes5/README.md) | Azure Storage изнутри: глубокий разбор пяти сервисов — Blob (бинарные объекты), File (оплата pay-as-you-go vs Google Диск), Queue (асинхронные очереди, FIFO, RabbitMQ), Table (нереляционная база «ключ–значение»), Disk (диски для VM) |
+| [`notes6/`](notes6/README.md) | Масштабирование и балансировка: VM Scale Sets (вертикальное vs горизонтальное, режимы Uniform / Flexible, autoscale по метрикам и расписанию) и Load Balancing (frontend IP, backend pool, health probes, правила) |
 
 ### 📚 Домашние задания (ДЗ)
 
@@ -26,6 +27,8 @@
 |---|---|
 | [`dz1/`](dz1/) | Первое домашнее задание по облачной теме |
 | [`dz2/`](dz2/) | Второе домашнее задание по облачной теме |
+| [`dz3/`](dz3/) | Amazon S3 bucket: подключение S3 для хранения медиафайлов Django/DRF-проекта, миграция с Azure Blob Storage, IAM-пользователь и подписанные ссылки |
+| [`dz4/`](dz4/) | VM Scale Sets и Load Balancing: Flask-приложение из приватного ACR на двух VM в VMSS за Azure Load Balancer, деплой через `CustomScript` |
 
 ---
 
