@@ -25,8 +25,8 @@
 
 | Папка | Что внутри |
 |---|---|
-| [`dz1/`](dz1/) | Первое домашнее задание по облачной теме |
-| [`dz2/`](dz2/) | Второе домашнее задание по облачной теме |
+| [`dz1/`](dz1/) | Лабораторная «On-Premises»: проект физического сервера для EduSpace — спецификация комплектующих, кошторис в USD по ценам Софии, RAID и резервное копирование |
+| [`dz2/`](dz2/) | Azure Static Web Apps: установка Azure CLI (winget, `az login`), создание Static Web App `nikita-gaber1` с привязкой GitHub-репозитория HTML и автодеплоем через GitHub Actions |
 | [`dz3/`](dz3/) | Amazon S3 bucket: подключение S3 для хранения медиафайлов Django/DRF-проекта, миграция с Azure Blob Storage, IAM-пользователь и подписанные ссылки |
 | [`dz4/`](dz4/) | VM Scale Sets и Load Balancing: Flask-приложение из приватного ACR на двух VM в VMSS за Azure Load Balancer, деплой через `CustomScript` |
 
