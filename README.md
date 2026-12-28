@@ -30,6 +30,12 @@
 | [`dz3/`](dz3/) | Amazon S3 bucket: подключение S3 для хранения медиафайлов Django/DRF-проекта, миграция с Azure Blob Storage, IAM-пользователь и подписанные ссылки |
 | [`dz4/`](dz4/) | VM Scale Sets и Load Balancing: Flask-приложение из приватного ACR на двух VM в VMSS за Azure Load Balancer, деплой через `CustomScript` |
 
+### ⚙️ Шпаргалки
+
+| Файл | Что внутри |
+|---|---|
+| [`cli-cheatsheet/`](cli-cheatsheet/README.md) | Все команды из практических работ в одном месте: подготовка Azure CLI, Static Web Apps, ACR + Docker, VMSS + LB + NSG, пересборка контейнера на VM, очистка ресурсов после сдачи |
+
 ---
 
 ## 🗓️ Темы занятий на практике
